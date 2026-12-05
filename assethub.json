@@ -11,8 +11,8 @@
     ]
   },
   "buy": {
-    "monthlyUrl": "",
-    "lifetimeUrl": "",
+    "monthlyUrl": "https://resethub.tebex.io/package/7853209",
+    "lifetimeUrl": "https://resethub.tebex.io/package/7853219",
     "monthlyPrice": "$15",
     "lifetimePrice": "$50",
     "storeUrl": "",
