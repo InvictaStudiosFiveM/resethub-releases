@@ -11,12 +11,12 @@
     ]
   },
   "buy": {
-    "monthlyUrl": "https://resetmaps.tebex.io/package/7853209",
-    "lifetimeUrl": "https://resetmaps.tebex.io/package/7853219",
+    "monthlyUrl": "",
+    "lifetimeUrl": "",
     "monthlyPrice": "$15",
     "lifetimePrice": "$50",
     "storeUrl": "",
-    "invite": "https://discord.gg/YTwDcVR3P3",
+    "invite": "https://discord.gg/WbJ4n2cvzS",
     "download": "https://github.com/InvictaStudiosFiveM/resethub-releases/releases/latest/download/AssetHub-Setup.exe"
   }
 }
